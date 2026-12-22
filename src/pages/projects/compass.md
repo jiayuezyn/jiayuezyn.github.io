@@ -20,3 +20,7 @@ One HTTP call takes free-text expectations plus a location anchor and returns ra
 - **Site scrapers off by default** — generic web search first; mudah is never scraped (ToS); search-backend failover (SearXNG → DDG → Bing).
 - **No fabricated listings** — thin results are reported thin; the real-listing gate rejects aggregate pages on both gather paths.
 - **9-scenario system test** runs the owner's real requirements through the live pipeline; report committed with screenshots.
+
+## Bring your own key
+
+Compass reads listings with an AI model. Visitors paste their own free **Gemini** or **Groq** key in the AI key panel. It stays in their browser, rides only on their own requests, and the server never stores or logs it. Only those two providers are accepted, so nobody can point the server at another URL.
