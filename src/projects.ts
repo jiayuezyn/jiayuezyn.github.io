@@ -12,7 +12,7 @@ export const projects: Project[] = [
   {
     slug: "dobby-log",
     name: "dobby-log",
-    line: "A work diary your coding agent writes for you, plus a dashboard and weekly growth suggestions. Local-first, zero dependencies.",
+    line: "A work diary your coding agent writes for you, plus a dashboard with a weekly growth coach and a resume bank built from your own logs. Local-first, zero dependencies.",
     repo: "https://github.com/jiayuezyn/dobby-log",
     status: "live",
     tags: ["ai-agents", "claude-code", "productivity"],
