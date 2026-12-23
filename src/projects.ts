@@ -57,4 +57,12 @@ export const projects: Project[] = [
     status: "live",
     tags: ["backend", "system-design", "typescript"],
   },
+  {
+    slug: "bookbot",
+    name: "bookbot",
+    line: "Run a booking business from a chat: a Google Sheet is the database, Telegram is the UI, and the AI has to ask a person before it touches money or roles.",
+    repo: "https://github.com/jiayuezyn/bookbot",
+    status: "live",
+    tags: ["ai-agents", "python", "small-business"],
+  },
 ];
